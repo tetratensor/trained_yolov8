@@ -6,7 +6,7 @@
 
 ### プレビュー
 
-![出力 gif](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/results.gif)
+![出力 gif](./results.gif)
 
 ## 方法論
 
@@ -44,10 +44,10 @@ def send_frame_as_email(frame, to_email):
 
 システムには、ビデオフィードで暴力が検出された場合に関連するフレームが添付されてアラートを送信するメール通知機能が装備されています。<br>
 **スニペット**<br><br>
-![email snapshot](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/Screenshot%202023-11-04%20at%2013.32.43.png)
+![email snapshot](./Screenshot%202023-11-04%20at%2013.32.43.png)
 
 **送信されたフレーム:** <br><br>
-![Frame sent in email](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/frame.jpg)
+![Frame sent in email](./frame.jpg)
 
 ## はじめに（二重モデル暴力検出システム）
 
@@ -94,7 +94,7 @@ while True:
 ```
 
 **プロンプト出力スナップショット**<br><br>
-![prompt output snapshot](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/Screenshot%202023-11-04%20at%2012.58.12.png)
+![prompt output snapshot](./Screenshot%202023-11-04%20at%2012.58.12.png)
 
 ### リアルタイムビデオ処理
 
@@ -107,24 +107,24 @@ cap = cv2.VideoCapture(0)
 
 ### データセット相関図
 
-![Dataset Correlogram](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/labels_correlogram.jpg)
+![Dataset Correlogram](./labels_correlogram.jpg)
 相関図は、データセット内の異なるクラスの相関関係と分布を示しており、データセットのバランスと多様性を強調しています。
 
 ### 混同行列
 
-![Normalized Confusion Matrix](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/confusion_matrix_normalized.png)
+![Normalized Confusion Matrix](./confusion_matrix_normalized.png)
 正規化された混同行列は、モデルの分類精度を表示し、暴力行為の検出における高い真陽性率と低い偽陽性率を示しています。
 
 ### トレーニング結果
 
-![Training Results](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/results.png)
+![Training Results](./results.png)
 モデルのトレーニングパフォーマンスを示すグラフであり、損失関数の最適化と、精度やリコールなどの主要指標の改善を図っています。
 
 検証予測
-![Validation preds](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/val_batch2_pred.jpg)
+![Validation preds](./val_batch2_pred.jpg)
 **予測** <br>
 
-![Validation labels](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/val_batch2_labels.jpg)
+![Validation labels](./val_batch2_labels.jpg)
 **基本事実またはラベル（これはトレーニングの初期段階です** <br>
 
 検証画像における予測と実際のラベルは、未知のデータに対するモデルの予測精度を視覚的に確認するためのものです。
@@ -143,8 +143,8 @@ cap = cv2.VideoCapture(0)
 
 - データセットへの正しいパスを含む data.yaml ファイルを更新してください。
 - main.py 内のメール設定を構成して、アラートを受け取れるようにしてください。
-- 検出システムを開始するには、[main.py](https://github.com/tetratensor/trained_yolov8/blob/ceab733f53d153e0e2fc24f01602d3d4243a78d9/main.py)スクリプトを実行します。
-- 2 つのモデルが使用されました：1 つは通常の yolo によるオブジェクト検出用で、もう 1 つはカスタムデータセット用です。こちらから[weights](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/best.pt)をダウンロードし、[main.py](https://github.com/tetratensor/trained_yolov8/blob/ceab733f53d153e0e2fc24f01602d3d4243a78d9/main.py)ファイルでロードしてください。
+- 検出システムを開始するには、[main.py](./main.py)スクリプトを実行します。
+- 2 つのモデルが使用されました：1 つは通常の yolo によるオブジェクト検出用で、もう 1 つはカスタムデータセット用です。こちらから[weights](./best.pt)をダウンロードし、[main.py](./main.py)ファイルでロードしてください。
 
 ## セットアップと設定
 
@@ -159,4 +159,4 @@ cap = cv2.VideoCapture(0)
 
 私たちの暴力検出システムは、人工知能の力を活用した自動監視とリアルタイムアラートを通じて、公共の安全を向上させるための重要なステップを表しています。
 
-システムの設定と使用方法の詳細については、リポジトリに提供されている[main.py](https://github.com/tetratensor/trained_yolov8/blob/ceab733f53d153e0e2fc24f01602d3d4243a78d9/main.py)スクリプトの詳細なコメントと、[Jupyter notebook](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/violence_detection_custom_dataset_yolo_train.ipynb)を参照してください。
+システムの設定と使用方法の詳細については、リポジトリに提供されている[main.py](./main.py)スクリプトの詳細なコメントと、[Jupyter notebook](./violence_detection_custom_dataset_yolo_train.ipynb)を参照してください。

@@ -8,7 +8,7 @@ The aim of this project is to create a real-time violence detection system using
 
 ### Preview
 
-![output gif](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/results.gif)
+![output gif](./results.gif)
 
 ## Methodology
 
@@ -45,10 +45,10 @@ def send_frame_as_email(frame, to_email):
 
 The system is equipped with an email notification feature that sends out an alert with the relevant frame attached when violence is detected in the video feed.<br>
 **Snippets**<br><br>
-![email snapshot](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/Screenshot%202023-11-04%20at%2013.32.43.png)
+![email snapshot](./Screenshot%202023-11-04%20at%2013.32.43.png)
 
 **The Frame sent:** <br><br>
-![Frame sent in email](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/frame.jpg)
+![Frame sent in email](./frame.jpg)
 
 ## Introduction(Dual-Model Violence Detection System
 
@@ -96,7 +96,7 @@ while True:
 ```
 
 **Prompt Output Snapshot**<br><br>
-![prompt output snapshot](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/Screenshot%202023-11-04%20at%2012.58.12.png)
+![prompt output snapshot](./Screenshot%202023-11-04%20at%2012.58.12.png)
 
 ### Real-Time Video Processing
 
@@ -109,25 +109,25 @@ The script captures live video feeds, applies the trained YOLO model to detect v
 
 ### Dataset Correlogram
 
-![Dataset Correlogram](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/labels_correlogram.jpg)
+![Dataset Correlogram](./labels_correlogram.jpg)
 The correlogram illustrates the correlation and distribution of different classes within our dataset, highlighting the dataset's balance and diversity.
 
 ### Confusion Matrix
 
-![Normalized Confusion Matrix](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/confusion_matrix_normalized.png)
+![Normalized Confusion Matrix](./confusion_matrix_normalized.png)
 The normalized confusion matrix displays the model's classification accuracy, demonstrating a high true positive rate and low false positive rate for the detection of violent behavior.
 
 ### Training Results
 
-![Training Results](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/results.png)
+![Training Results](./results.png)
 Graphs depicting the training performance of the model, illustrating the optimization of the loss function and improvements in key metrics such as precision and recall.
 
 ### Validation Predictions
 
-![Validation preds](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/val_batch2_pred.jpg)
+![Validation preds](./val_batch2_pred.jpg)
 **Predictions**<br>
 
-![Validation labels](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/val_batch2_labels.jpg)
+![Validation labels](./val_batch2_labels.jpg)
 **Ground Truth or Labels(This was still early in training).** <br>
 
 Validation images with predictions versus actual labels provide a visual confirmation of the model's predictive accuracy on unseen data.
@@ -146,8 +146,8 @@ To run the violence detection system:
 
 - Update the data.yaml file with the correct paths to your dataset.
 - Configure the email settings in main.py to receive alerts.
-- Execute the [main.py](https://github.com/tetratensor/trained_yolov8/blob/ceab733f53d153e0e2fc24f01602d3d4243a78d9/main.py) script to start the detection system.
-- There were two models used: one is for object detection which is the regular yolo(you can downloads its weights using ultralytics) and one with the custom dataset, here are the weight, you can download the [weights](https://github.com/tetratensor/trained_yolov8/blob/755e475415a8dc857b9121e3c4d51aa13941bb93/best.pt) and load then in the [main.py](https://github.com/tetratensor/trained_yolov8/blob/ceab733f53d153e0e2fc24f01602d3d4243a78d9/main.py) file.
+- Execute the [main.py](./main.py) script to start the detection system.
+- There were two models used: one is for object detection which is the regular yolo(you can downloads its weights using ultralytics) and one with the custom dataset, here are the weight, you can download the [weights](./best.pt) and load then in the [main.py](./main.py) file.
 
 ## Setup and Configuration
 
@@ -162,4 +162,4 @@ To run the violence detection system:
 
 Our violence detection system represents a significant step towards enhancing public safety through automated monitoring and real-time alerts using the power of Artificial Intelligence.
 
-For more information on setting up and using the system, please refer to the detailed comments in the main.py script and the [Jupyter notebook](https://github.com/tetratensor/trained_yolov8/blob/4f80aeafcec674f8fb1a30910a9af469364a9b3c/violence_detection_custom_dataset_yolo_train.ipynb) provided in the repository.
+For more information on setting up and using the system, please refer to the detailed comments in the main.py script and the [Jupyter notebook](./violence_detection_custom_dataset_yolo_train.ipynb) provided in the repository.
